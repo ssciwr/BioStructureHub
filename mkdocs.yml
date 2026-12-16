@@ -44,7 +44,6 @@ nav:
   - Who we are: 
     - about.md
     - projects.md
-    - cite.md
     - News:
       - blog/index.md
   - What we offer: 
@@ -54,6 +53,7 @@ nav:
     - resources/methods.md
     - resources/learning.md
   - Tutorials: 
+    - tutorials/tutorials.md
     - tutorials/tutorial_AF2_bwVisu.md 
     - tutorials/tutorial_AF3_bwVisu.md 
     - tutorials/tutorial_Bindcraft_bwVisu.md
@@ -89,3 +89,4 @@ plugins:
       blog_toc: true
   - search
   - callouts
+  - mkdocs-pdf
